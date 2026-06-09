@@ -1,0 +1,12 @@
+.colorField { margin-bottom: 1rem; }
+.colorLabel { font-size: 13px; font-weight: 500; color: var(--text-muted); display: block; margin-bottom: 8px; }
+.colorRow { display: flex; gap: 8px; flex-wrap: wrap; }
+.colorSwatch {
+  width: 28px; height: 28px; border-radius: 50%;
+  border: 2px solid transparent; cursor: pointer; transition: transform 0.1s;
+}
+
+.colorSwatch:hover { transform: scale(1.15); }
+.colorSelected { border-color: var(--text); transform: scale(1.1); }
+.error { color: var(--danger); font-size: 13px; margin-bottom: 1rem; }
+.actions { display: flex; gap: 8px; justify-content: flex-end; margin-top: 0.5rem; }

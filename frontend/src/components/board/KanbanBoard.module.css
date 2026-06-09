@@ -1,0 +1,8 @@
+.board {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 1rem;
+  align-items: flex-start;
+}
+.board::-webkit-scrollbar { height: 6px; }

@@ -1,0 +1,83 @@
+.sidebar {
+  width: var(--sidebar-width);
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 1.25rem 1rem 1rem;
+}
+.logoIcon {
+  width: 32px;
+  height: 32px;
+  background: var(--primary);
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.logoText { font-size: 17px; font-weight: 700; letter-spacing: -0.3px; }
+
+.nav { padding: 0 8px; display: flex; flex-direction: column; gap: 2px; }
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--text-muted);
+  transition: background 0.12s, color 0.12s;
+  position: relative;
+}
+.navLink:hover { background: var(--surface-hover); color: var(--text); }
+.navActive { background: var(--primary-bg) !important; color: var(--primary) !important; font-weight: 500; }
+.badge {
+  margin-left: auto;
+  background: var(--danger);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  border-radius: 99px;
+  padding: 1px 6px;
+  min-width: 18px;
+  text-align: center;
+}
+
+.projectsSection { flex: 1; padding: 1rem 8px 0; overflow: hidden; display: flex; flex-direction: column; }
+.projectsHeader { display: flex; align-items: center; justify-content: space-between; padding: 0 4px; margin-bottom: 4px; }
+.sectionLabel { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-light); }
+.addProjectBtn { background: none; border: none; color: var(--text-muted); cursor: pointer; font-size: 18px; line-height: 1; padding: 2px 6px; border-radius: 6px; }
+.addProjectBtn:hover { background: var(--surface-hover); color: var(--text); }
+.projectList { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 1px; }
+.projectLink { display: flex; align-items: center; gap: 8px; padding: 7px 10px; border-radius: 8px; font-size: 13px; color: var(--text-muted); transition: background 0.12s; overflow: hidden; }
+.projectLink:hover { background: var(--surface-hover); color: var(--text); }
+.projectActive { background: var(--surface-hover) !important; color: var(--text) !important; font-weight: 500; }
+.projectDot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.projectName { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.noProjects { font-size: 12px; color: var(--text-light); padding: 8px 10px; }
+.loadingProjects { display: flex; justify-content: center; padding: 12px; }
+.newProjectBtn { margin-top: 8px; background: none; border: 1px dashed var(--border); color: var(--text-muted); padding: 7px 10px; border-radius: 8px; font-size: 13px; cursor: pointer; text-align: left; transition: border-color 0.15s, color 0.15s; }
+.newProjectBtn:hover { border-color: var(--primary); color: var(--primary); }
+
+.userSection {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid var(--border);
+  margin-top: auto;
+}
+.userInfo { flex: 1; display: flex; align-items: center; gap: 8px; overflow: hidden; }
+.userDetails { overflow: hidden; }
+.userName { font-size: 12px; color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: block; }
+.signOutBtn { background: none; border: none; color: var(--text-light); cursor: pointer; padding: 6px; border-radius: 6px; display: flex; align-items: center; }
+.signOutBtn:hover { background: var(--surface-hover); color: var(--danger); }

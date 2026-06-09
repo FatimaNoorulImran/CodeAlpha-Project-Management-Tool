@@ -1,0 +1,39 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #eef2ff 0%, #f8fafc 60%);
+  padding: 1rem;
+}
+.card {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  padding: 2rem 2rem 1.5rem;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border);
+}
+
+.brand { display: flex; align-items: center; gap: 10px; margin-bottom: 1.75rem; }
+.brandIcon {
+  width: 38px; height: 38px;
+  background: var(--primary);
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+}
+.brandName { font-size: 20px; font-weight: 700; letter-spacing: -0.3px; }
+
+.heading { font-size: 16px; font-weight: 500; color: var(--text-muted); margin-bottom: 1.25rem; }
+
+.form { display: flex; flex-direction: column; }
+
+.error { color: var(--danger); font-size: 13px; margin-bottom: 1rem; }
+
+.footer { text-align: center; font-size: 13px; color: var(--text-muted); margin-top: 1.25rem; }
+.link { color: var(--primary); font-weight: 500; }
+.link:hover { text-decoration: underline; }
+
+.successIcon { font-size: 2.5rem; text-align: center; margin-bottom: 1rem; }
+.successMsg { font-size: 14px; color: var(--text-muted); line-height: 1.6; margin-bottom: 1.5rem; text-align: center; }
