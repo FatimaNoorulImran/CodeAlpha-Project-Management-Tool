@@ -34,7 +34,7 @@ taskflow/
 │   │   ├── controllers/      # Route handlers
 │   │   ├── middleware/        # Auth middleware
 │   │   └── routes/           # Express routers
-│   ├── .env.example
+│   ├── .env
 │   ├── package.json
 │   └── server.js
 │
@@ -53,7 +53,7 @@ taskflow/
 │   │   ├── pages/            # Route-level page components
 │   │   ├── App.jsx
 │   │   └── main.jsx
-│   ├── .env.example
+│   ├── .env
 │   └── package.json
 │
 ├── docs/
@@ -74,7 +74,6 @@ taskflow/
 
 ```bash
 cd backend
-cp .env.example .env
 # Fill in your Supabase credentials in .env
 npm install
 npm run dev
@@ -84,7 +83,6 @@ npm run dev
 
 ```bash
 cd frontend
-cp .env.example .env
 # Fill in your Supabase credentials in .env
 npm install
 npm run dev
